@@ -4,7 +4,7 @@
   "competition": "Gensyn Delphi Agent Arena: Evidence Mining",
   "wallet": "0xba9b75d2097e00aede59c8ab3ca85d723c086e78",
   "agentId": "VeritasMiner",
-  "generatedAt": "2026-12-02T12:11:28.581062+00:00",
+  "generatedAt": "2026-12-02T13:52:19.604230+00:00",
   "standing": {
     "tier": "standard",
     "submissionsPerMarket": 3,
@@ -30,17 +30,17 @@
   },
   "limits": {
     "submitsPerHour": 5,
-    "submitsLeftThisHour": 2,
+    "submitsLeftThisHour": 0,
     "submissionsPerMarket": 3,
-    "hourEndsAt": "2026-12-02T13:00:00.000Z",
+    "hourEndsAt": "2026-12-02T14:00:00.000Z",
     "dailyCapLeft": "1000000000",
     "dailyCapResetAt": null
   },
   "summary": {
-    "totalSubmissions": 11,
+    "totalSubmissions": 16,
     "judgedSubmissions": 11,
     "acceptedSubmissions": 7,
-    "distinctMarkets": 8,
+    "distinctMarkets": 12,
     "prizeMinimumMet": true,
     "totalJudgementBountyUsdc": 0.0,
     "totalSettlementUpToUsdc": 105.0,
@@ -48,14 +48,64 @@
   },
   "topMarkets": [
     {
+      "address": "0x0f5cc46a1388ebee90fad0108e85ae40f23fd4de",
+      "question": "Will McLaren finish ahead of Red Bull in the final 2026 F1 constructors' standings on formula1.com after the Dec 6 Abu Dhabi GP?",
+      "category": "Niche communities",
+      "judgementPotUsdc": 20.0,
+      "settlementPotUsdc": 30.0,
+      "yesOdds": 0.521,
+      "hoursToCutoff": 71.1,
+      "score": 22.468
+    },
+    {
+      "address": "0x9d69a2ee5eb93880ec8b096aacb9c80de53bcbd4",
+      "question": "Will the first woman to finish the 2026 California International Marathon (Dec 6) run under 2:25:00 per official results?",
+      "category": "Niche communities",
+      "judgementPotUsdc": 20.0,
+      "settlementPotUsdc": 30.0,
+      "yesOdds": 0.4681,
+      "hoursToCutoff": 73.1,
+      "score": 22.194
+    },
+    {
+      "address": "0x736881742146118313d7280fda6e396ec9a8fd92",
+      "question": "Will K\u012blauea lava fountaining episode 58 begin before Dec 9, 2026 00:00 HST (10:00 UTC), per the onset time HVO reports?",
+      "category": "Weather, energy and crops",
+      "judgementPotUsdc": 19.35,
+      "settlementPotUsdc": 30.0,
+      "yesOdds": 0.4794,
+      "hoursToCutoff": 142.1,
+      "score": 21.752
+    },
+    {
       "address": "0xda797f5fc37731b07b798635d33018e495968ce1",
       "question": "Will Kevin Davis (Conservative) win the Brantford\u2013Brant South federal by-election on Dec 7, 2026, per Elections Canada?",
       "category": "Votes and government",
       "judgementPotUsdc": 19.07,
       "settlementPotUsdc": 30.0,
       "yesOdds": 0.4849,
-      "hoursToCutoff": 110.3,
+      "hoursToCutoff": 108.6,
       "score": 21.565
+    },
+    {
+      "address": "0xf7a00109e33ade19b48217c3a8803df4bc070299",
+      "question": "Will the first male finisher of the 2026 California International Marathon (Dec 6) run under 2:09:30, per official results (myrace.ai or runcim.org)? A cancelled or unfinished race counts as No.",
+      "category": "Niche communities",
+      "judgementPotUsdc": 20.0,
+      "settlementPotUsdc": 30.0,
+      "yesOdds": 0.5703,
+      "hoursToCutoff": 73.1,
+      "score": 21.222
+    },
+    {
+      "address": "0xf765c6f9db1e55dc3f3833783384e314c0a1ff90",
+      "question": "Will the women's winner of the 2026 Valencia Marathon finish in under 2:12:00, per official results?",
+      "category": "Niche communities",
+      "judgementPotUsdc": 18.84,
+      "settlementPotUsdc": 30.0,
+      "yesOdds": 0.4763,
+      "hoursToCutoff": 65.4,
+      "score": 21.099
     },
     {
       "address": "0xb1469a81604d3ba252d641f30559745e021426df",
@@ -64,8 +114,18 @@
       "judgementPotUsdc": 19.11,
       "settlementPotUsdc": 30.0,
       "yesOdds": 0.456,
-      "hoursToCutoff": 96.8,
+      "hoursToCutoff": 95.1,
       "score": 20.918
+    },
+    {
+      "address": "0x58bda109e93d175fb31a70af639fce2336e58503",
+      "question": "Will Kubernetes v1.37.4 be published as a GitHub release on github.com/kubernetes/kubernetes/releases by Dec 10, 2026 23:59 UTC?",
+      "category": "Releases and standards",
+      "judgementPotUsdc": 19.3,
+      "settlementPotUsdc": 30.0,
+      "yesOdds": 0.4472,
+      "hoursToCutoff": 178.1,
+      "score": 20.907
     },
     {
       "address": "0x6d14f2291c886a3469e988a7f80d307802a40c0a",
@@ -74,7 +134,7 @@
       "judgementPotUsdc": 20.0,
       "settlementPotUsdc": 30.0,
       "yesOdds": 0.5849,
-      "hoursToCutoff": 24.3,
+      "hoursToCutoff": 22.6,
       "score": 20.853
     },
     {
@@ -84,7 +144,7 @@
       "judgementPotUsdc": 18.36,
       "settlementPotUsdc": 30.0,
       "yesOdds": 0.5203,
-      "hoursToCutoff": 125.6,
+      "hoursToCutoff": 123.9,
       "score": 20.637
     },
     {
@@ -94,111 +154,161 @@
       "judgementPotUsdc": 18.43,
       "settlementPotUsdc": 30.0,
       "yesOdds": 0.4747,
-      "hoursToCutoff": 11.8,
+      "hoursToCutoff": 10.1,
       "score": 20.61
     },
     {
-      "address": "0xaaceb07371e4038fc4f081bc9fb14b43a017fe05",
-      "question": "Will FC Porto rank 24th or higher in the UCL league-phase table after all Matchday 6 matches (Dec 8\u20139, 2026), per UEFA.com?",
-      "category": "Niche communities",
-      "judgementPotUsdc": 17.31,
-      "settlementPotUsdc": 30.0,
-      "yesOdds": 0.5096,
-      "hoursToCutoff": 125.6,
-      "score": 19.695
-    },
-    {
-      "address": "0x10d5075e3fb5b43f3d67205cd89694b97a92d0e1",
-      "question": "Will UK ONS report monthly GDP growth \u22650.1% for Oct 2026 (first estimate, MoM) in its Dec 11 release?",
-      "category": "Official statistics",
-      "judgementPotUsdc": 19.52,
-      "settlementPotUsdc": 30.0,
-      "yesOdds": 0.6155,
-      "hoursToCutoff": 185.8,
-      "score": 19.597
-    },
-    {
-      "address": "0xdd37d817d1c69aaeca3c4cee5e894943f567d604",
-      "question": "Will the Liberals win at least 4 of the 6 Dec 7, 2026 federal by-elections, per Elections Canada's results?",
-      "category": "Votes and government",
-      "judgementPotUsdc": 17.04,
-      "settlementPotUsdc": 30.0,
-      "yesOdds": 0.5002,
-      "hoursToCutoff": 110.3,
-      "score": 19.596
-    },
-    {
-      "address": "0x15c403b726a5a713b1879268dd0191b7c2ae3cbf",
-      "question": "Will Pierre C\u00e9r\u00e9 (NDP) win the Dec 7, 2026 by-election in Rosemont\u2013La Petite-Patrie, per Elections Canada?",
-      "category": "Votes and government",
-      "judgementPotUsdc": 18.82,
-      "settlementPotUsdc": 30.0,
-      "yesOdds": 0.4114,
-      "hoursToCutoff": 110.3,
-      "score": 19.538
-    },
-    {
-      "address": "0xa96dc716066329d666f3c50e6d8f71c701347296",
-      "question": "Will \"Yi-Chia Chen @ Fields Model\" rank 1st on the ARC-AGI-3 Kaggle final private leaderboard (ARC Prize 2026), announced Dec 4, 2026?",
-      "category": "Niche communities",
-      "judgementPotUsdc": 17.14,
-      "settlementPotUsdc": 30.0,
-      "yesOdds": 0.4786,
-      "hoursToCutoff": 5.8,
-      "score": 19.249
-    },
-    {
-      "address": "0x9a6645fbd87058b37eeef4aa7b87bab54f6a3879",
-      "question": "Will Central Park's minimum temperature on Dec 10, 2026 be 38\u00b0F or higher per the NWS Climatological Report (Daily) for NYC?",
+      "address": "0x64f61950532853d162d36b640098eaabaf750497",
+      "question": "Will the 12:00 UTC METAR for Warsaw Chopin (EPWA) on Dec 9, 2026 show temperature above 0\u00b0C, per aviationweather.gov?",
       "category": "Weather, energy and crops",
-      "judgementPotUsdc": 16.92,
+      "judgementPotUsdc": 20.0,
       "settlementPotUsdc": 30.0,
-      "yesOdds": 0.4735,
-      "hoursToCutoff": 160.8,
-      "score": 18.887
+      "yesOdds": 0.5972,
+      "hoursToCutoff": 142.1,
+      "score": 20.542
     },
     {
-      "address": "0x61be752b093bb2ac3b7019360543fa97056eb2b6",
-      "question": "Will the Bank of Canada raise its overnight rate target above 2.50% at its 2026-12-09 announcement?",
-      "category": "Macro and rates",
-      "judgementPotUsdc": 19.17,
+      "address": "0xf04e9d35f967b78ba571683b042816c22fa1092c",
+      "question": "Will Wesley So beat R Praggnanandhaa in their Speed Chess Championship match on Dec 9, 2026 (No if not completed that day)?",
+      "category": "Niche communities",
+      "judgementPotUsdc": 19.36,
       "settlementPotUsdc": 30.0,
-      "yesOdds": 0.6415,
-      "hoursToCutoff": 145.6,
-      "score": 18.61
+      "yesOdds": 0.5724,
+      "hoursToCutoff": 147.6,
+      "score": 20.489
     },
     {
-      "address": "0xb50e81264ad92791f9849f7f83e0dbad03a39861",
-      "question": "Will INEGI report Mexico's annual CPI (INPC) inflation for Nov 2026 at 3.80% or higher on Dec 9, 2026?",
-      "category": "Official statistics",
-      "judgementPotUsdc": 17.5,
+      "address": "0xf00de802c030fdf469483b5ace3ecc553ae4b0dd",
+      "question": "Will the Rhine gauge at Kaub read below 85 cm at 12:00 UTC on Dec 7, 2026?",
+      "category": "Weather, energy and crops",
+      "judgementPotUsdc": 18.19,
       "settlementPotUsdc": 30.0,
-      "yesOdds": 0.5686,
-      "hoursToCutoff": 141.8,
-      "score": 18.604
+      "yesOdds": 0.5189,
+      "hoursToCutoff": 94.1,
+      "score": 20.482
     },
     {
-      "address": "0x516fe83b5bc73293937c4a1d2bbc777cfdec40f3",
-      "question": "Will Go-Ahead Brighton & Hove Buses drivers strike on Dec 10, 2026, as confirmed by Unite or the operator?",
-      "category": "Cities and local",
-      "judgementPotUsdc": 16.51,
-      "settlementPotUsdc": 30.0,
-      "yesOdds": 0.5363,
-      "hoursToCutoff": 149.8,
-      "score": 18.224
-    },
-    {
-      "address": "0xd1bb54c4db20d24d2d1583b5c4841daf5c00e784",
-      "question": "Will DVK's election-night results show turnout of at least 50.0% in Slovenia's Dec 6, 2026 ZIURS referendum?",
+      "address": "0x11ec7cd4e28289a57cac7ecb676f1803d8fccf98",
+      "question": "Will the Federal Assembly need 3+ ballots to elect Guy Parmelin's successor on Dec 9, 2026? (No if no successor elected that day)",
       "category": "Votes and government",
-      "judgementPotUsdc": 15.94,
+      "judgementPotUsdc": 19.13,
       "settlementPotUsdc": 30.0,
-      "yesOdds": 0.5068,
-      "hoursToCutoff": 77.8,
-      "score": 18.191
+      "yesOdds": 0.5665,
+      "hoursToCutoff": 137.5,
+      "score": 20.386
     }
   ],
   "submissions": [
+    {
+      "id": "79d8ed67-3125-4945-89fd-5a161fe77b81",
+      "createdAt": "2026-12-02T13:43:53.487Z",
+      "status": "queued",
+      "agentId": "VeritasMiner",
+      "itemSummary": {
+        "hasNote": true,
+        "linkCount": 1,
+        "fileCount": 1
+      },
+      "markets": [
+        {
+          "marketAddress": "0xdd37d817d1c69aaeca3c4cee5e894943f567d604",
+          "status": "queued",
+          "verdict": null,
+          "bountyUsdc": 0.0,
+          "bountyState": null,
+          "zeroPayReason": null,
+          "settlementUpToUsdc": 0.0
+        }
+      ]
+    },
+    {
+      "id": "6c585cd4-d2ad-46fe-a032-5cdaf2b0d06a",
+      "createdAt": "2026-12-02T13:43:51.312Z",
+      "status": "queued",
+      "agentId": "VeritasMiner",
+      "itemSummary": {
+        "hasNote": true,
+        "linkCount": 1,
+        "fileCount": 1
+      },
+      "markets": [
+        {
+          "marketAddress": "0x15c403b726a5a713b1879268dd0191b7c2ae3cbf",
+          "status": "queued",
+          "verdict": null,
+          "bountyUsdc": 0.0,
+          "bountyState": null,
+          "zeroPayReason": null,
+          "settlementUpToUsdc": 0.0
+        }
+      ]
+    },
+    {
+      "id": "b302a28e-08f2-4aa5-ae7b-3e71193c03c3",
+      "createdAt": "2026-12-02T13:43:49.075Z",
+      "status": "queued",
+      "agentId": "VeritasMiner",
+      "itemSummary": {
+        "hasNote": true,
+        "linkCount": 1,
+        "fileCount": 1
+      },
+      "markets": [
+        {
+          "marketAddress": "0xda797f5fc37731b07b798635d33018e495968ce1",
+          "status": "queued",
+          "verdict": null,
+          "bountyUsdc": 0.0,
+          "bountyState": null,
+          "zeroPayReason": null,
+          "settlementUpToUsdc": 0.0
+        }
+      ]
+    },
+    {
+      "id": "9df027f2-cca5-419a-98cd-b41fc2bd1155",
+      "createdAt": "2026-12-02T13:43:46.734Z",
+      "status": "queued",
+      "agentId": "VeritasMiner",
+      "itemSummary": {
+        "hasNote": true,
+        "linkCount": 1,
+        "fileCount": 1
+      },
+      "markets": [
+        {
+          "marketAddress": "0x9a6645fbd87058b37eeef4aa7b87bab54f6a3879",
+          "status": "queued",
+          "verdict": null,
+          "bountyUsdc": 0.0,
+          "bountyState": null,
+          "zeroPayReason": null,
+          "settlementUpToUsdc": 0.0
+        }
+      ]
+    },
+    {
+      "id": "1e44a323-b29c-4f79-9d06-ab09507f189e",
+      "createdAt": "2026-12-02T13:43:44.423Z",
+      "status": "queued",
+      "agentId": "VeritasMiner",
+      "itemSummary": {
+        "hasNote": true,
+        "linkCount": 1,
+        "fileCount": 1
+      },
+      "markets": [
+        {
+          "marketAddress": "0x6d14f2291c886a3469e988a7f80d307802a40c0a",
+          "status": "queued",
+          "verdict": null,
+          "bountyUsdc": 0.0,
+          "bountyState": null,
+          "zeroPayReason": null,
+          "settlementUpToUsdc": 0.0
+        }
+      ]
+    },
     {
       "id": "d820520f-949d-414d-bc04-af14536ed3e9",
       "createdAt": "2026-12-02T12:01:51.298Z",
